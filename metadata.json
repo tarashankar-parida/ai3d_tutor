@@ -1,0 +1,5 @@
+{
+  "name": "3D AI Tutor",
+  "description": "An interactive 3D AI teacher that can see images, chat via text, and speak responses.",
+  "requestFramePermissions": []
+}
